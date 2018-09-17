@@ -1,0 +1,7 @@
+Welcome to the sturdy-rotary-phone wiki!
+1. *** #+BEGIN_QUOTE
+#+BEGIN_QUOTE
+1. * //
+#+END_QUOTE
+
+#+END_QUOTE
